@@ -1,0 +1,9 @@
+google-play-scraper
+pandas
+numpy
+scikit-learn
+tensorflow
+matplotlib
+seaborn
+wget
+nltk
